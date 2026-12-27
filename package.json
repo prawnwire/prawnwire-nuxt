@@ -60,7 +60,7 @@
     "@types/node": "^20.19.43",
     "h3": "^1.15.0",
     "nuxt": "^4.0.0",
-    "prawnwire": "file:../prawnwire-node/prawnwire-0.4.0.tgz",
+    "prawnwire": "^0.4.0",
     "typescript": "^5.9.3",
     "vitest": "^3.2.7"
   }
