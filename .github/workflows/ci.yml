@@ -38,6 +38,7 @@ jobs:
         run: pnpm install --frozen-lockfile && pnpm run build && npm pack
       # Switch to --frozen-lockfile once pnpm-lock.yaml is committed (see "For maintainers" in the README).
       - run: pnpm install --no-frozen-lockfile
+      - run: pnpm run dev:prepare
       - run: pnpm run typecheck
       - run: pnpm test
       - run: pnpm run build
