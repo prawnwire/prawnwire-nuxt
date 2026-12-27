@@ -1,0 +1,67 @@
+{
+  "name": "@prawnwire/nuxt",
+  "version": "0.1.0",
+  "description": "Nuxt module for the Prawnwire email API: a server-only client and a webhook signature check.",
+  "keywords": [
+    "prawnwire",
+    "nuxt",
+    "nuxt-module",
+    "email",
+    "transactional",
+    "webhook",
+    "typescript"
+  ],
+  "license": "MIT",
+  "author": "Prawnwire",
+  "homepage": "https://github.com/prawnwire/prawnwire-nuxt#readme",
+  "bugs": {
+    "url": "https://github.com/prawnwire/prawnwire-nuxt/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/prawnwire/prawnwire-nuxt.git"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/types.d.mts",
+      "import": "./dist/module.mjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/module.mjs",
+  "types": "./dist/types.d.mts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "packageManager": "pnpm@10.33.2",
+  "scripts": {
+    "build": "nuxt-module-build build",
+    "prepare": "nuxt-module-build build --stub && nuxt-module-build prepare",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --maxWorkers=3"
+  },
+  "dependencies": {
+    "@nuxt/kit": "^4.0.0",
+    "defu": "^6.1.4"
+  },
+  "peerDependencies": {
+    "prawnwire": "^0.4.0"
+  },
+  "devDependencies": {
+    "@nuxt/module-builder": "^1.0.0",
+    "@nuxt/schema": "^4.0.0",
+    "@types/node": "^20.19.43",
+    "h3": "^1.15.0",
+    "nuxt": "^4.0.0",
+    "prawnwire": "file:../prawnwire-node/prawnwire-0.4.0.tgz",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  }
+}
