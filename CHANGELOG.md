@@ -6,6 +6,14 @@ All notable changes to this package are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-27
+
+### Changed
+
+- Published from CI with npm provenance. The package contents are the same as 0.1.0.
+- `npm publish` builds the module in `prepack`, including the Nuxt type generation, so a fresh clone packs the full
+  runtime. The development stub moved to `dev:prepare`.
+
 ## [0.1.0] - 2026-12-27
 
 ### Added

@@ -1,6 +1,6 @@
 {
   "name": "@prawnwire/nuxt",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Nuxt module for the Prawnwire email API: a server-only client and a webhook signature check.",
   "keywords": [
     "prawnwire",
